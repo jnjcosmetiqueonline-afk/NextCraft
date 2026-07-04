@@ -22,8 +22,8 @@ export default function PrivacyPage() {
             { title: '3. Information Sharing', body: 'We do not sell, trade, or rent your personal information to third parties. We may share your information with trusted service providers who assist us in operating our website and conducting our business, subject to confidentiality agreements.' },
             { title: '4. Data Security', body: 'We implement industry-standard security measures to protect your personal information against unauthorised access, alteration, disclosure, or destruction. Your data is stored on secure servers with encryption in transit and at rest.' },
             { title: '5. Cookies', body: 'Our website uses cookies to enhance your browsing experience. You can choose to disable cookies through your browser settings, though this may affect some functionality of our website.' },
-            { title: '6. Your Rights', body: 'You have the right to access, correct, or delete your personal information at any time. To exercise these rights, please contact us at hello@nextcraft.agency.' },
-            { title: '7. Contact Us', body: 'If you have questions about this Privacy Policy, please contact us at hello@nextcraft.agency or via our contact page.' },
+            { title: '6. Your Rights', body: 'You have the right to access, correct, or delete your personal information at any time. To exercise these rights, please contact us at nextcraft.agency@gmail.com.' },
+            { title: '7. Contact Us', body: 'If you have questions about this Privacy Policy, please contact us at nextcraft.agency@gmail.com or via our contact page.' },
           ].map((section) => (
             <SectionReveal key={section.title}>
               <div>

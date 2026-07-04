@@ -24,7 +24,7 @@ export default function TermsPage() {
             { title: '5. Confidentiality', body: 'Both parties agree to maintain confidentiality of proprietary information shared during the engagement. This includes business strategies, technical specifications, and any other non-public information.' },
             { title: '6. Limitation of Liability', body: 'Next Craft liability for any claim arising from our services shall not exceed the total fees paid for the specific project giving rise to the claim. We are not liable for indirect, consequential, or incidental damages.' },
             { title: '7. Governing Law', body: 'These terms are governed by applicable international digital commerce law. Any disputes will be resolved through good-faith negotiation, followed by binding arbitration if necessary.' },
-            { title: '8. Contact', body: 'Questions about these terms should be directed to hello@nextcraft.agency.' },
+            { title: '8. Contact', body: 'Questions about these terms should be directed to nextcraft.agency@gmail.com.' },
           ].map((section) => (
             <SectionReveal key={section.title}>
               <div>

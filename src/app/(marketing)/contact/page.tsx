@@ -23,7 +23,7 @@ const schema = z.object({
 type FormData = z.infer<typeof schema>
 
 const contactInfo = [
-  { icon: Mail, label: 'Email', value: 'hello@nextcraft.agency', href: 'mailto:hello@nextcraft.agency' },
+  { icon: Mail, label: 'Email', value: 'nextcraft.agency@gmail.com', href: 'mailto:nextcraft.agency@gmail.com' },
   { icon: Phone, label: 'WhatsApp', value: '+92 302 2432685', href: 'https://wa.me/923022432685' },
   { icon: MapPin, label: 'Location', value: 'Pakistan (Remote Worldwide)', href: null },
 ]

@@ -15,7 +15,7 @@ const projects = [
     tags: ['Next.js', 'Supabase', 'Stripe'],
     glow: 'rgba(99,102,241,',
     slug: 'techflow-saas',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+    image: '/images/portfolio/techflow-saas.jpg',
     accent: 'from-indigo-600/80 to-blue-700/80',
   },
   {
@@ -24,7 +24,7 @@ const projects = [
     tags: ['Python', 'OpenAI', 'React'],
     glow: 'rgba(139,92,246,',
     slug: 'shopifybot-ai',
-    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80',
+    image: '/images/portfolio/shopifybot-ai.jpg',
     accent: 'from-violet-600/80 to-purple-700/80',
   },
   {
@@ -33,7 +33,7 @@ const projects = [
     tags: ['React Native', 'Node.js', 'ML'],
     glow: 'rgba(6,182,212,',
     slug: 'healthtrack-app',
-    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80',
+    image: '/images/portfolio/healthtrack-app.jpg',
     accent: 'from-cyan-600/80 to-teal-700/80',
   },
   {
@@ -42,7 +42,7 @@ const projects = [
     tags: ['Web3', 'React', 'TypeScript'],
     glow: 'rgba(59,130,246,',
     slug: 'cryptodesk',
-    image: 'https://images.unsplash.com/photo-1642790551116-18e150f248e3?auto=format&fit=crop&w=800&q=80',
+    image: '/images/portfolio/cryptodesk.jpg',
     accent: 'from-blue-600/80 to-indigo-700/80',
   },
   {
@@ -51,7 +51,7 @@ const projects = [
     tags: ['Next.js', 'AI', 'WebRTC'],
     glow: 'rgba(16,185,129,',
     slug: 'edulearn',
-    image: 'https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=800&q=80',
+    image: '/images/portfolio/edulearn.jpg',
     accent: 'from-emerald-600/80 to-green-700/80',
   },
   {
@@ -60,7 +60,7 @@ const projects = [
     tags: ['Node.js', 'AI', 'APIs'],
     glow: 'rgba(244,63,94,',
     slug: 'automate-pro',
-    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80',
+    image: '/images/portfolio/automate-pro.jpg',
     accent: 'from-rose-600/80 to-pink-700/80',
   },
 ]

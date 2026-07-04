@@ -99,9 +99,9 @@ export default function Footer() {
             <h3 className="text-sm font-semibold text-white uppercase tracking-widest mb-5">Get In Touch</h3>
             <ul className="space-y-3 mb-6">
               <li>
-                <a href="mailto:hello@nextcraft.agency" className="flex items-center gap-2 text-sm text-white/50 hover:text-white transition-colors">
+                <a href="mailto:nextcraft.agency@gmail.com" className="flex items-center gap-2 text-sm text-white/50 hover:text-white transition-colors">
                   <Mail size={14} className="text-indigo-400 flex-shrink-0" />
-                  hello@nextcraft.agency
+                  nextcraft.agency@gmail.com
                 </a>
               </li>
               <li>
